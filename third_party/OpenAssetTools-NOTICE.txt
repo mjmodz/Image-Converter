@@ -1,0 +1,9 @@
+ImageConverter IWI support is based on the image format behavior implemented by:
+
+OpenAssetTools 0.31.0
+Copyright its contributors
+Licensed under the GNU General Public License version 3.0
+
+The IWI implementation was adapted for ImageConverter's 8-bit RGBA conversion
+pipeline and DXT5 / BC3 output. ImageConverter is distributed under GPLv3; see
+the root LICENSE file for the complete license text.
