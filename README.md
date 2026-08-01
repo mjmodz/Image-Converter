@@ -1,4 +1,4 @@
-# ImageConverter
+# Image Converter
 
 Free and unlimited image conversions. Supports various image formats including CoD IWI format for various titles.
 
